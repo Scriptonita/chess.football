@@ -75,7 +75,7 @@ Em cada turno, o jogador ativo recebe os **Pontos de Ação (PA)** definidos ao 
 Quem dá o pontapé inicial do primeiro turno depende do modo de jogo:
 
 - **Partida online (PvP)**: as **brancas** começam sempre.
-- **Treino (vs IA)**: começa o lado **escolhido pelo jogador** ao criar a partida.
+- **Treino (vs bot)**: começa o lado **escolhido pelo jogador** ao criar a partida.
 
 Em ambos os casos o pontapé inicial é dado pela **dama** da equipa que começa, que inicia com a bola na sua casa central. Os pontapés iniciais **após um golo** seguem a regra da [secção 7](#7-depois-de-um-golo) (começa a equipa que sofreu o golo).
 
@@ -140,6 +140,16 @@ Quando uma peça **não cavalo** realiza um passe, a bola viaja em linha reta. S
 - O turno do jogador que passou **termina imediatamente** (os PA passam a 0).
 
 > **Importante**: os passes do cavalo **não podem ser intercetados**. A bola "salta" até ao destino exato.
+
+### Fora de jogo
+
+Uma peça **que não seja o rei** não pode **terminar o turno com a bola dentro da área adversária**.
+
+- Se o turno terminar assim (PA esgotados, turno terminado voluntariamente ou por qualquer outro motivo), essa peça fica em **fora de jogo** e a bola passa para o **rei adversário**, na sua casa.
+- Não há turno de aviso: basta terminar um turno assim.
+- O rei adversário receber a bola conta como **toque de uma peça adversária** para o recuo (9b): levanta o bloqueio do guarda-redes da equipa que cometeu o fora de jogo.
+
+**Motivo**: impede que uma equipa estacione a bola dentro da área adversária, onde só o rei pode defender.
 
 ---
 
@@ -208,6 +218,7 @@ Uma vez que o rei larga a bola (voluntária ou automaticamente), **nenhuma peça
 - **Entrada / Desarme**: moveres-te para a casa de um adversário com a bola para lha roubar.
 - **Interceção**: peça adversária que captura um passe no seu trajeto; o turno do passador termina.
 - **Golo**: passe que alcança a casa do rei adversário.
-- **Área**: zona de 5×2 casas em cada extremo do campo; só o rei defensor pode pisá-la.
+- **Área**: zona de 5×2 casas em cada extremo do campo; na própria área só pode estar o rei (as peças adversárias podem entrar).
+- **Fora de jogo**: terminar o turno com uma peça que não seja o rei com a bola dentro da área adversária; a bola passa para o rei adversário.
 
 ---
