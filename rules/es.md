@@ -75,7 +75,7 @@ Cada turno, el jugador activo recibe los **Puntos de Acción (PA)** definidos al
 Quién hace el saque del primer turno depende del modo de juego:
 
 - **Partida online (PvP)**: sacan siempre las **blancas**.
-- **Entrenamiento (vs IA)**: saca el bando **elegido por el jugador** al crear la partida.
+- **Entrenamiento (vs bot)**: saca el bando **elegido por el jugador** al crear la partida.
 
 En ambos casos el saque lo realiza la **dama** del bando que saca, que empieza con el balón en su casilla central. Los saques **tras un gol** se rigen por la regla de la [sección 7](#7-después-de-un-gol) (saca el equipo que ha encajado).
 
@@ -140,6 +140,16 @@ Cuando una pieza **no caballo** realiza un pase, el balón viaja en línea recta
 - El turno del jugador que pasó **termina inmediatamente** (los PA se ponen a 0).
 
 > **Importante**: los pases del caballo **no pueden ser interceptados**. El balón "salta" hasta el destino exacto.
+
+### Fuera de juego
+
+Una pieza que **no sea el rey** no puede **terminar el turno con el balón dentro del área rival**.
+
+- Si el turno termina así (por agotar los PA, por terminarlo voluntariamente o por cualquier otro motivo), esa pieza queda en **fuera de juego** y el balón pasa al **rey rival**, en su casilla.
+- No hay turno de aviso: basta con terminar un turno así.
+- Que el rey rival reciba el balón cuenta como **toque de una pieza rival** a efectos de la cesión al portero (9b): levanta el bloqueo del portero del equipo que ha cometido el fuera de juego.
+
+**Motivo**: evita que un equipo aparque el balón dentro del área rival, donde solo el rey puede defender.
 
 ---
 
@@ -208,6 +218,7 @@ Una vez que el rey suelta el balón (de forma voluntaria o automática), **ningu
 - **Entrada / Tackle**: moverte a la casilla de un rival con balón para robárselo.
 - **Intercepción**: pieza rival que captura un pase en su recorrido; el turno del pasador termina.
 - **Gol**: pase que alcanza la casilla del rey rival.
-- **Área**: zona de 5×2 casillas en cada extremo del campo; solo el rey defensor puede pisarla.
+- **Área**: zona de 5×2 casillas en cada extremo del campo; dentro de la propia área solo puede estar el rey (las piezas rivales sí pueden entrar).
+- **Fuera de juego**: terminar el turno con una pieza que no es el rey en posesión del balón dentro del área rival; el balón pasa al rey rival.
 
 ---

@@ -75,7 +75,7 @@ In jedem Zug erhält der aktive Spieler die bei der Spielerstellung festgelegten
 Wer den Anstoß im ersten Zug ausführt, hängt vom Spielmodus ab:
 
 - **Online-Spiel (PvP)**: **Weiß** stößt immer an.
-- **Training (gegen KI)**: die vom Spieler bei der Spielerstellung **gewählte Seite** stößt an.
+- **Training (gegen Bot)**: die vom Spieler bei der Spielerstellung **gewählte Seite** stößt an.
 
 In beiden Fällen wird der Anstoß von der **Dame** der anstoßenden Seite ausgeführt, die mit dem Ball auf ihrem zentralen Feld beginnt. Anstöße **nach einem Tor** folgen der Regel aus [Abschnitt 7](#7-nach-einem-tor) (die Mannschaft, die das Tor kassiert hat, stößt an).
 
@@ -140,6 +140,16 @@ Wenn eine **Nicht-Springer-Figur** einen Pass spielt, fliegt der Ball geradeaus.
 - Der Zug des passenden Spielers **endet sofort** (AP werden auf 0 gesetzt).
 
 > **Wichtig**: Springer-Pässe **können nicht abgefangen werden**. Der Ball „springt" zum exakten Zielfeld.
+
+### Abseits
+
+Eine Figur, **die nicht der König ist**, darf **den Zug nicht mit dem Ball im gegnerischen Strafraum beenden**.
+
+- Endet der Zug so (Aktionspunkte verbraucht, Zug freiwillig beendet oder aus einem anderen Grund), steht diese Figur im **Abseits**, und der Ball geht an den **gegnerischen König** auf dessen Feld.
+- Es gibt keinen Warnzug: Ein einziger so beendeter Zug genügt.
+- Dass der gegnerische König den Ball erhält, gilt für die Rückpassregel (9b) als **Ballberührung durch eine gegnerische Figur**: Die Torwartsperre der Mannschaft, die im Abseits stand, wird aufgehoben.
+
+**Grund**: Eine Mannschaft soll den Ball nicht im gegnerischen Strafraum parken können, wo nur der König verteidigen kann.
 
 ---
 
@@ -208,6 +218,7 @@ Sobald der König den Ball abgibt (freiwillig oder automatisch), **darf keine Fi
 - **Tackling**: auf das Feld eines ballführenden Gegners ziehen, um ihm den Ball abzunehmen.
 - **Abfangen**: gegnerische Figur, die einen Pass auf seinem Weg abfängt; der Zug des Passgebers endet.
 - **Tor**: Pass, der das Feld des gegnerischen Königs erreicht.
-- **Strafraum**: 5×2-Zone an jedem Ende des Spielfelds; nur der verteidigende König darf ihn betreten.
+- **Strafraum**: 5×2-Zone an jedem Ende des Spielfelds; im eigenen Strafraum darf nur der König stehen (gegnerische Figuren dürfen ihn betreten).
+- **Abseits**: den Zug mit einer Figur, die nicht der König ist, mit Ball im gegnerischen Strafraum beenden; der Ball geht an den gegnerischen König.
 
 ---

@@ -75,7 +75,7 @@ Each turn, the active player has the **Action Points (AP)** chosen when the matc
 Who takes the very first kickoff of the match depends on the game mode:
 
 - **Online match (PvP)**: **white** always kicks off.
-- **Training (vs AI)**: the side **chosen by the player** when creating the match kicks off.
+- **Training (vs bot)**: the side **chosen by the player** when creating the match kicks off.
 
 In both cases the kickoff is taken by the **queen** of the serving side, which starts with the ball on its central square. Kickoffs **after a goal** follow the rule in [section 7](#7-after-a-goal) (the conceding team kicks off).
 
@@ -140,6 +140,16 @@ When a **non-knight** piece performs a pass, the ball travels in a straight line
 - The passing player's turn **ends immediately** (AP set to 0).
 
 > **Important**: knight passes **cannot be intercepted**. The ball "jumps" to its exact destination.
+
+### Offside
+
+A piece **other than the king** may not **end the turn holding the ball inside the rival area**.
+
+- If the turn ends that way (action points spent, turn ended voluntarily, or any other reason), that piece is **offside** and the ball goes to the **rival king**, on its square.
+- There is no warning turn: ending one turn that way is enough.
+- The rival king receiving the ball counts as **a rival piece touching it** for the backpass rule (9b): it lifts the keeper block of the team that was offside.
+
+**Why**: it stops a team from parking the ball inside the rival area, where only the king can defend.
 
 ---
 
@@ -208,6 +218,7 @@ Once the king releases the ball (voluntarily or automatically), **no teammate ca
 - **Tackle**: moving onto a rival piece holding the ball to steal it.
 - **Interception**: a rival piece catches a pass in transit; the passer's turn ends.
 - **Goal**: a pass that reaches the rival king's square.
-- **Area**: 5×2 zone at each end of the board; only the defending king can step on it.
+- **Area**: 5×2 zone at each end of the board; inside its own area only the king may stand (rival pieces may enter).
+- **Offside**: ending the turn with a piece other than the king holding the ball inside the rival area; the ball goes to the rival king.
 
 ---
