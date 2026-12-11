@@ -75,7 +75,7 @@ Règles supplémentaires :
 Qui effectue le coup d'envoi du premier tour dépend du mode de jeu :
 
 - **Partie en ligne (PvP)** : les **blancs** engagent toujours.
-- **Entraînement (vs IA)** : engage la couleur **choisie par le joueur** à la création de la partie.
+- **Entraînement (vs bot)** : engage la couleur **choisie par le joueur** à la création de la partie.
 
 Dans les deux cas, le coup d'envoi est donné par la **dame** du camp qui engage, qui commence avec le ballon sur sa case centrale. Les coups d'envoi **après un but** suivent la règle de la [section 7](#7-après-un-but) (engage l'équipe qui a encaissé).
 
@@ -140,6 +140,16 @@ Quand une pièce **autre que le cavalier** effectue une passe, le ballon voyage 
 - Le tour du joueur qui a passé **se termine immédiatement** (les PA sont mis à 0).
 
 > **Important** : les passes du cavalier **ne peuvent pas être interceptées**. Le ballon « saute » jusqu'à la destination exacte.
+
+### Hors-jeu
+
+Une pièce **autre que le roi** ne peut pas **terminer le tour avec le ballon dans la surface adverse**.
+
+- Si le tour se termine ainsi (PA épuisés, fin de tour volontaire ou toute autre raison), cette pièce est **hors-jeu** et le ballon passe au **roi adverse**, sur sa case.
+- Il n'y a pas de tour d'avertissement : il suffit de terminer un tour ainsi.
+- Le fait que le roi adverse reçoive le ballon compte comme **un contact d'une pièce adverse** pour la passe en retrait (9b) : cela lève le blocage du gardien de l'équipe hors-jeu.
+
+**Raison** : cela empêche une équipe de garer le ballon dans la surface adverse, où seul le roi peut défendre.
 
 ---
 
@@ -208,6 +218,7 @@ Une fois que le roi a lâché le ballon (volontairement ou automatiquement), **a
 - **Tacle** : te déplacer sur la case d'un adversaire avec le ballon pour le lui voler.
 - **Interception** : pièce adverse qui capture une passe sur son trajet ; le tour du passeur se termine.
 - **But** : passe qui atteint la case du roi adverse.
-- **Surface** : zone de 5×2 cases à chaque extrémité du terrain ; seul le roi défenseur peut y poser le pied.
+- **Surface** : zone de 5×2 cases à chaque extrémité du terrain ; dans sa propre surface, seul le roi peut se trouver (les pièces adverses peuvent y entrer).
+- **Hors-jeu** : terminer le tour avec une pièce autre que le roi en possession du ballon dans la surface adverse ; le ballon passe au roi adverse.
 
 ---

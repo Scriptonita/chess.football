@@ -75,7 +75,7 @@ In ogni turno, il giocatore attivo riceve i **Punti Azione (PA)** definiti alla 
 Chi effettua il calcio d'inizio del primo turno dipende dalla modalità di gioco:
 
 - **Partita online (PvP)**: i **bianchi** danno sempre il via.
-- **Allenamento (vs IA)**: dà il via la fazione **scelta dal giocatore** alla creazione della partita.
+- **Allenamento (vs bot)**: dà il via la fazione **scelta dal giocatore** alla creazione della partita.
 
 In entrambi i casi il calcio d'inizio è eseguito dalla **donna** della squadra che batte, che inizia con la palla nella sua casella centrale. I calci d'inizio **dopo un gol** seguono la regola della [sezione 7](#7-dopo-un-gol) (batte la squadra che ha subito gol).
 
@@ -140,6 +140,16 @@ Quando un pezzo **non cavallo** effettua un passaggio, la palla viaggia in linea
 - Il turno del giocatore che ha passato **termina immediatamente** (i PA vengono azzerati).
 
 > **Importante**: i passaggi del cavallo **non possono essere intercettati**. La palla "salta" fino alla destinazione esatta.
+
+### Fuorigioco
+
+Un pezzo **diverso dal re** non può **terminare il turno con la palla dentro l'area avversaria**.
+
+- Se il turno termina così (PA esauriti, turno terminato volontariamente o per qualsiasi altro motivo), quel pezzo è in **fuorigioco** e la palla passa al **re avversario**, sulla sua casella.
+- Non c'è un turno di avviso: basta terminare un turno così.
+- Il fatto che il re avversario riceva la palla conta come **tocco di un pezzo avversario** per il retropassaggio (9b): toglie il blocco del portiere della squadra in fuorigioco.
+
+**Motivo**: impedisce a una squadra di parcheggiare la palla dentro l'area avversaria, dove solo il re può difendere.
 
 ---
 
@@ -208,6 +218,7 @@ Una volta che il re libera la palla (volontariamente o automaticamente), **nessu
 - **Tackle**: muoverti sulla casella di un avversario con la palla per rubargliela.
 - **Intercettazione**: pezzo avversario che cattura un passaggio sul suo percorso; il turno del passatore termina.
 - **Gol**: passaggio che raggiunge la casella del re avversario.
-- **Area**: zona di 5×2 caselle a ciascuna estremità del campo; solo il re difensore può calpestarla.
+- **Area**: zona di 5×2 caselle a ciascuna estremità del campo; nella propria area può stare solo il re (i pezzi avversari possono entrarci).
+- **Fuorigioco**: terminare il turno con un pezzo diverso dal re in possesso della palla dentro l'area avversaria; la palla passa al re avversario.
 
 ---
