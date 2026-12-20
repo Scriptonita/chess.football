@@ -88,7 +88,7 @@ Dans les deux cas, le coup d'envoi est donné par la **dame** du camp qui engage
 2. **Passer** — la pièce qui a le ballon le lance vers une case de destination.
    - La pièce ne bouge pas, seul le ballon voyage.
    - Le ballon vole en suivant le schéma directionnel de la pièce.
-   - Chaque pièce ne peut passer qu'**une fois par tour**. Une passe vers le roi adverse (le tir au but, voir la section 6) compte aussi comme sa passe.
+   - Chaque pièce ne peut passer qu'**une fois par tour**. Une passe vers le roi adverse (le tir au but, voir la [section 6](#6-comment-marquer-un-but)) compte aussi comme sa passe.
    - Les **pièces de ton équipe** sur le trajet **n'affectent pas la passe** : le ballon vole au-dessus d'elles.
    - Une **pièce adverse** sur la trajectoire **intercepte la passe** (ou c'est un **but** si cette pièce adverse est le roi). Les passes du **cavalier** sont l'exception : elles sautent par-dessus tout, seule la case de destination compte.
 

@@ -88,7 +88,7 @@ In entrambi i casi il calcio d'inizio è eseguito dalla **donna** della squadra 
 2. **Passare** — il pezzo che ha la palla la lancia verso una casella di destinazione.
    - Il pezzo non si muove, viaggia solo la palla.
    - La palla segue lo schema direzionale del pezzo.
-   - Ogni pezzo può passare **una sola volta per turno**. Un passaggio verso il re avversario (il tiro in porta, vedi la sezione 6) conta anch'esso come il suo passaggio.
+   - Ogni pezzo può passare **una sola volta per turno**. Un passaggio verso il re avversario (il tiro in porta, vedi la [sezione 6](#6-come-segnare-un-gol)) conta anch'esso come il suo passaggio.
    - I **pezzi propri** sul percorso **non influenzano il passaggio**: la palla vola sopra di loro.
    - Un **pezzo avversario** sulla traiettoria **intercetta il passaggio** (o è **gol** se quel pezzo avversario è il re). I passaggi del **cavallo** sono l'eccezione: saltano sopra tutto, conta solo la casella di destinazione.
 

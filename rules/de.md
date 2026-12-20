@@ -88,7 +88,7 @@ In beiden Fällen wird der Anstoß von der **Dame** der anstoßenden Seite ausge
 2. **Pass** — die Figur mit dem Ball wirft ihn auf ein Zielfeld.
    - Die Figur bewegt sich nicht, nur der Ball fliegt.
    - Der Ball fliegt nach dem Bewegungsmuster der Figur.
-   - Jede Figur kann nur **einmal pro Zug** passen. Ein Pass auf den gegnerischen König (der Torschuss, siehe Abschnitt 6) zählt ebenfalls als ihr Pass.
+   - Jede Figur kann nur **einmal pro Zug** passen. Ein Pass auf den gegnerischen König (der Torschuss, siehe [Abschnitt 6](#6-wie-man-ein-tor-erzielt)) zählt ebenfalls als ihr Pass.
    - **Eigene Figuren** auf dem Weg **beeinflussen den Pass nicht**: der Ball fliegt über sie hinweg.
    - Eine **gegnerische Figur** auf der Flugbahn **fängt den Pass ab** (oder es ist ein **Tor**, wenn diese gegnerische Figur der König ist). Pässe des **Springers** sind die Ausnahme: sie springen über alles hinweg, nur das Zielfeld zählt.
 

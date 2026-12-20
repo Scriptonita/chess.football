@@ -88,7 +88,7 @@ Em ambos os casos o pontapé inicial é dado pela **dama** da equipa que começa
 2. **Passar** — a peça com a bola lança-a para uma casa de destino.
    - A peça não se move, apenas a bola viaja.
    - A bola voa seguindo o padrão direcional da peça.
-   - Cada peça só pode passar **uma vez por turno**. Um passe para o rei adversário (o remate à baliza, ver a secção 6) também conta como o seu passe.
+   - Cada peça só pode passar **uma vez por turno**. Um passe para o rei adversário (o remate à baliza, ver a [secção 6](#6-como-marcar-um-golo)) também conta como o seu passe.
    - As **peças da tua equipa** no trajeto **não afetam o passe**: a bola voa por cima delas.
    - Uma **peça adversária** no trajeto **interceta o passe** (ou é **golo** se essa peça for o rei). Os passes do **cavalo** são a exceção: saltam sobre tudo, conta apenas a casa de destino.
 

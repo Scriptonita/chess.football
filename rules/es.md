@@ -88,7 +88,7 @@ En ambos casos el saque lo realiza la **dama** del bando que saca, que empieza c
 2. **Pasar** — la pieza que tiene el balón lo lanza a una casilla destino.
    - La pieza no se mueve, solo viaja el balón.
    - El balón vuela siguiendo el patrón direccional de la pieza.
-   - Cada pieza solo puede pasar **una vez por turno**. Un pase al rey rival (el disparo a puerta, ver la sección 6) también cuenta como su pase.
+   - Cada pieza solo puede pasar **una vez por turno**. Un pase al rey rival (el disparo a puerta, ver la [sección 6](#6-cómo-marcar-un-gol)) también cuenta como su pase.
    - Las **piezas propias** del recorrido **no afectan al pase**: el balón vuela por encima de ellas.
    - Una **pieza rival** en el trayecto **intercepta el pase** (o es **gol** si esa pieza rival es el rey). Los pases del **caballo** son la excepción: saltan por encima de todo, solo importa la casilla de destino.
 
