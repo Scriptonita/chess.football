@@ -88,6 +88,7 @@ En ambos casos el saque lo realiza la **dama** del bando que saca, que empieza c
 2. **Pasar** — la pieza que tiene el balón lo lanza a una casilla destino.
    - La pieza no se mueve, solo viaja el balón.
    - El balón vuela siguiendo el patrón direccional de la pieza.
+   - Cada pieza solo puede pasar **una vez por turno**. Un pase al rey rival (el disparo a puerta, ver la sección 6) también cuenta como su pase.
    - Las **piezas propias** del recorrido **no afectan al pase**: el balón vuela por encima de ellas.
    - Una **pieza rival** en el trayecto **intercepta el pase** (o es **gol** si esa pieza rival es el rey). Los pases del **caballo** son la excepción: saltan por encima de todo, solo importa la casilla de destino.
 
@@ -102,7 +103,10 @@ En ambos casos el saque lo realiza la **dama** del bando que saca, que empieza c
 ### Restricciones
 
 - Una pieza que ya se ha movido en este turno no puede volver a moverse.
-- Una pieza **sí puede moverse y pasar en el mismo turno** (2 PA en total).
+- Cada pieza dispone como máximo de **un movimiento y un pase por turno**, independientes entre sí: puede moverse y pasar en el mismo turno (2 PA en total), en cualquier orden.
+- Una pieza que ya ha pasado en este turno no puede volver a pasar, aunque recupere el balón. Recuperar la posesión (recepción, entrada o balón suelto) no devuelve ni el movimiento ni el pase ya usados.
+- Una pieza que acaba de ganar el balón y todavía no ha pasado en este turno sí puede pasar, incluido el disparo al rey rival.
+- Los permisos de todas las piezas se renuevan al empezar cada turno, también en el primer turno tras un gol.
 - Puedes mover varias piezas distintas en el mismo turno.
 - Solo puedes hacer un pase si una de tus piezas tiene el balón.
 

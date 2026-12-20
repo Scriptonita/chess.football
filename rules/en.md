@@ -88,6 +88,7 @@ In both cases the kickoff is taken by the **queen** of the serving side, which s
 2. **Pass** — the piece holding the ball kicks it toward a destination square.
    - The piece does not move; only the ball travels.
    - The ball follows the piece's directional pattern.
+   - Each piece can only pass **once per turn**. A pass to the rival king (the shot on goal, see section 6) also counts as its pass.
    - **Your own pieces** on the path **do not affect the pass**: the ball flies over them.
    - A **rival piece** on the trajectory **intercepts the pass** (or it is a **goal** if that rival piece is the king). **Knight passes are the exception**: they jump over everything, only the destination square matters.
 
@@ -102,7 +103,10 @@ In both cases the kickoff is taken by the **queen** of the serving side, which s
 ### Constraints
 
 - A piece that has already moved this turn cannot move again.
-- A piece **can move and pass in the same turn** (2 AP total).
+- Each piece has at most **one move and one pass per turn**, independent of each other: it can move and pass in the same turn (2 AP total), in either order.
+- A piece that has already passed this turn cannot pass again, even if it gets the ball back. Regaining possession (receiving, tackling or picking up a loose ball) does not restore a move or a pass already used.
+- A piece that has just won the ball and has not passed yet this turn can pass, including a shot at the rival king.
+- Every piece's allowances reset at the start of each turn, including the first turn after a goal.
 - You can move several different pieces in the same turn.
 - You can only pass if one of your pieces is holding the ball.
 

@@ -88,6 +88,7 @@ In beiden Fällen wird der Anstoß von der **Dame** der anstoßenden Seite ausge
 2. **Pass** — die Figur mit dem Ball wirft ihn auf ein Zielfeld.
    - Die Figur bewegt sich nicht, nur der Ball fliegt.
    - Der Ball fliegt nach dem Bewegungsmuster der Figur.
+   - Jede Figur kann nur **einmal pro Zug** passen. Ein Pass auf den gegnerischen König (der Torschuss, siehe Abschnitt 6) zählt ebenfalls als ihr Pass.
    - **Eigene Figuren** auf dem Weg **beeinflussen den Pass nicht**: der Ball fliegt über sie hinweg.
    - Eine **gegnerische Figur** auf der Flugbahn **fängt den Pass ab** (oder es ist ein **Tor**, wenn diese gegnerische Figur der König ist). Pässe des **Springers** sind die Ausnahme: sie springen über alles hinweg, nur das Zielfeld zählt.
 
@@ -102,7 +103,10 @@ In beiden Fällen wird der Anstoß von der **Dame** der anstoßenden Seite ausge
 ### Einschränkungen
 
 - Eine Figur, die sich in diesem Zug bereits bewegt hat, kann sich nicht erneut bewegen.
-- Eine Figur **kann sich im selben Zug bewegen und passen** (insgesamt 2 AP).
+- Jede Figur hat höchstens **eine Bewegung und einen Pass pro Zug**, unabhängig voneinander: Sie kann sich im selben Zug bewegen und passen (insgesamt 2 AP), in beliebiger Reihenfolge.
+- Eine Figur, die in diesem Zug bereits gepasst hat, kann nicht erneut passen, auch wenn sie den Ball zurückgewinnt. Ballgewinn (Annahme, Tackling oder freier Ball) gibt weder eine bereits genutzte Bewegung noch einen bereits genutzten Pass zurück.
+- Eine Figur, die gerade den Ball gewonnen und in diesem Zug noch nicht gepasst hat, darf passen, auch auf den gegnerischen König schießen.
+- Die Rechte aller Figuren werden zu Beginn jedes Zuges erneuert, auch im ersten Zug nach einem Tor.
 - Du kannst im selben Zug mehrere verschiedene Figuren bewegen.
 - Du kannst nur passen, wenn eine deiner Figuren den Ball hat.
 

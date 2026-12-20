@@ -88,6 +88,7 @@ Dans les deux cas, le coup d'envoi est donné par la **dame** du camp qui engage
 2. **Passer** — la pièce qui a le ballon le lance vers une case de destination.
    - La pièce ne bouge pas, seul le ballon voyage.
    - Le ballon vole en suivant le schéma directionnel de la pièce.
+   - Chaque pièce ne peut passer qu'**une fois par tour**. Une passe vers le roi adverse (le tir au but, voir la section 6) compte aussi comme sa passe.
    - Les **pièces de ton équipe** sur le trajet **n'affectent pas la passe** : le ballon vole au-dessus d'elles.
    - Une **pièce adverse** sur la trajectoire **intercepte la passe** (ou c'est un **but** si cette pièce adverse est le roi). Les passes du **cavalier** sont l'exception : elles sautent par-dessus tout, seule la case de destination compte.
 
@@ -102,7 +103,10 @@ Dans les deux cas, le coup d'envoi est donné par la **dame** du camp qui engage
 ### Restrictions
 
 - Une pièce qui a déjà bougé pendant ce tour ne peut pas bouger à nouveau.
-- Une pièce **peut bouger et passer dans le même tour** (2 PA au total).
+- Chaque pièce dispose au maximum d'**un déplacement et d'une passe par tour**, indépendants l'un de l'autre : elle peut bouger et passer dans le même tour (2 PA au total), dans n'importe quel ordre.
+- Une pièce qui a déjà passé pendant ce tour ne peut pas passer à nouveau, même si elle récupère le ballon. Récupérer la possession (réception, tacle ou ballon libre) ne rend ni le déplacement ni la passe déjà utilisés.
+- Une pièce qui vient de gagner le ballon et n'a pas encore passé pendant ce tour peut passer, y compris tirer sur le roi adverse.
+- Les droits de toutes les pièces se renouvellent au début de chaque tour, y compris au premier tour après un but.
 - Tu peux déplacer plusieurs pièces différentes dans le même tour.
 - Tu ne peux faire une passe que si une de tes pièces a le ballon.
 
