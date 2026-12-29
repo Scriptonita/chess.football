@@ -88,6 +88,7 @@ Em ambos os casos o pontapé inicial é dado pela **dama** da equipa que começa
 2. **Passar** — a peça com a bola lança-a para uma casa de destino.
    - A peça não se move, apenas a bola viaja.
    - A bola voa seguindo o padrão direcional da peça.
+   - Cada peça só pode passar **uma vez por turno**. Um passe para o rei adversário (o remate à baliza, ver a [secção 6](#6-como-marcar-um-golo)) também conta como o seu passe.
    - As **peças da tua equipa** no trajeto **não afetam o passe**: a bola voa por cima delas.
    - Uma **peça adversária** no trajeto **interceta o passe** (ou é **golo** se essa peça for o rei). Os passes do **cavalo** são a exceção: saltam sobre tudo, conta apenas a casa de destino.
 
@@ -102,7 +103,10 @@ Em ambos os casos o pontapé inicial é dado pela **dama** da equipa que começa
 ### Restrições
 
 - Uma peça que já se moveu neste turno não pode voltar a mover-se.
-- Uma peça **pode mover-se e passar no mesmo turno** (2 PA no total).
+- Cada peça dispõe no máximo de **um movimento e um passe por turno**, independentes entre si: pode mover-se e passar no mesmo turno (2 PA no total), por qualquer ordem.
+- Uma peça que já passou neste turno não pode voltar a passar, mesmo que recupere a bola. Recuperar a posse (receção, desarme ou bola solta) não devolve nem o movimento nem o passe já usados.
+- Uma peça que acabou de ganhar a bola e ainda não passou neste turno pode passar, incluindo rematar ao rei adversário.
+- As permissões de todas as peças renovam-se no início de cada turno, também no primeiro turno após um golo.
 - Podes mover várias peças diferentes no mesmo turno.
 - Só podes fazer um passe se uma das tuas peças tiver a bola.
 

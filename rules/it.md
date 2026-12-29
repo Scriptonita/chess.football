@@ -88,6 +88,7 @@ In entrambi i casi il calcio d'inizio è eseguito dalla **donna** della squadra 
 2. **Passare** — il pezzo che ha la palla la lancia verso una casella di destinazione.
    - Il pezzo non si muove, viaggia solo la palla.
    - La palla segue lo schema direzionale del pezzo.
+   - Ogni pezzo può passare **una sola volta per turno**. Un passaggio verso il re avversario (il tiro in porta, vedi la [sezione 6](#6-come-segnare-un-gol)) conta anch'esso come il suo passaggio.
    - I **pezzi propri** sul percorso **non influenzano il passaggio**: la palla vola sopra di loro.
    - Un **pezzo avversario** sulla traiettoria **intercetta il passaggio** (o è **gol** se quel pezzo avversario è il re). I passaggi del **cavallo** sono l'eccezione: saltano sopra tutto, conta solo la casella di destinazione.
 
@@ -102,7 +103,10 @@ In entrambi i casi il calcio d'inizio è eseguito dalla **donna** della squadra 
 ### Restrizioni
 
 - Un pezzo che si è già mosso in questo turno non può muoversi di nuovo.
-- Un pezzo **può muoversi e passare nello stesso turno** (2 PA in totale).
+- Ogni pezzo dispone al massimo di **un movimento e un passaggio per turno**, indipendenti tra loro: può muoversi e passare nello stesso turno (2 PA in totale), in qualsiasi ordine.
+- Un pezzo che ha già passato in questo turno non può passare di nuovo, anche se recupera la palla. Recuperare il possesso (ricezione, contrasto o palla libera) non restituisce né il movimento né il passaggio già usati.
+- Un pezzo che ha appena conquistato la palla e non ha ancora passato in questo turno può passare, compreso il tiro al re avversario.
+- I permessi di tutti i pezzi si rinnovano all'inizio di ogni turno, anche nel primo turno dopo un gol.
 - Puoi muovere più pezzi diversi nello stesso turno.
 - Puoi passare solo se uno dei tuoi pezzi ha la palla.
 
