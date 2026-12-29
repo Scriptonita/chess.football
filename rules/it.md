@@ -122,8 +122,9 @@ La palla è sempre su una casella del tabellone. Può essere **libera** o **in p
 - **Cattura alla destinazione**: qualsiasi pezzo (incluso il cavallo) che termina il movimento sulla casella della palla libera la raccoglie.
 - **Tackle**: muovendoti sulla casella di un pezzo avversario che ha la palla, gli rubi il possesso e il pezzo avversario viene spostato su una casella ortogonale adiacente libera.
   - **Non puoi fare tackle al re avversario.**
-  - Lo spostamento segue una **priorità fissa**: destra → sinistra → sopra → sotto. Il pezzo avversario occupa la prima casella ortogonale libera in quell'ordine.
-  - La casella che l'attaccante **ha appena lasciato** conta come libera per lo spostamento: se le altre 4 ortogonali sono occupate ma l'attaccante proveniva da una di esse, l'avversario finisce lì.
+  - Lo spostamento segue una **priorità fissa**: destra → sinistra → sopra → sotto. Il pezzo avversario occupa la prima casella ortogonale libera in quell'ordine. Le direzioni sono quelle del tabellone, uguali per le due squadre: sopra è verso la riga 12.
+  - La casella che l'attaccante **ha appena lasciato** conta come libera per lo spostamento: se le altre 3 ortogonali sono occupate ma l'attaccante proveniva da una di esse, l'avversario finisce lì.
+  - Le caselle dell'**area propria** del pezzo spostato **non contano mai come libere**, nemmeno quella che l'attaccante ha appena lasciato: lì può stare solo il suo re.
   - Se dopo aver applicato quanto sopra **non resta alcuna casella libera** per il pezzo spostato, il tackle **non è permesso** (mossa illegale).
 
 ### Conduzione

@@ -122,8 +122,9 @@ El balón siempre está en una casilla del tablero. Puede estar **suelto** o **e
 - **Captura en el destino**: cualquier pieza (incluido el caballo) que termine su movimiento en la casilla del balón suelto, lo recoge.
 - **Entrada (*tackle*)**: al moverte a la casilla de una pieza rival que lleva el balón, le robas la posesión y la pieza rival es desplazada a una casilla ortogonal adyacente libre.
   - **No se puede entrar al rey rival.**
-  - El desplazamiento sigue una **prioridad fija**: derecha → izquierda → arriba → abajo. La pieza rival ocupa la primera casilla ortogonal libre en ese orden.
-  - La casilla que el atacante **acaba de vacar** cuenta como libre para el desplazamiento: si las otras 4 ortogonales están ocupadas pero el atacante venía de una de ellas, el rival cae allí.
+  - El desplazamiento sigue una **prioridad fija**: derecha → izquierda → arriba → abajo. La pieza rival ocupa la primera casilla ortogonal libre en ese orden. Las direcciones son las del tablero, iguales para los dos equipos: arriba es hacia la fila 12.
+  - La casilla que el atacante **acaba de vacar** cuenta como libre para el desplazamiento: si las otras 3 ortogonales están ocupadas pero el atacante venía de una de ellas, el rival cae allí.
+  - Las casillas del **área propia** de la pieza desplazada **nunca cuentan como libres**, ni siquiera la que el atacante acaba de vacar: ahí solo puede estar su rey.
   - Si tras aplicar lo anterior **no queda ninguna casilla libre** para el desplazado, la entrada **no está permitida** (el movimiento es ilegal).
 
 ### Conducción

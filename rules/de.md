@@ -122,8 +122,9 @@ Der Ball befindet sich immer auf einem Feld. Er kann **frei** oder im **Besitz**
 - **Aufnahme am Ziel**: jede Figur (auch der Springer), die ihre Bewegung auf dem Feld des freien Balls beendet, nimmt ihn auf.
 - **Tackling**: wenn du auf das Feld einer gegnerischen Figur ziehst, die den Ball trägt, stiehlst du ihr den Ball und die gegnerische Figur wird auf ein freies orthogonal angrenzendes Feld verschoben.
   - **Den gegnerischen König darfst du nicht tacklen.**
-  - Die Verschiebung folgt einer **festen Priorität**: rechts → links → oben → unten. Die gegnerische Figur belegt das erste freie orthogonale Feld in dieser Reihenfolge.
-  - Das Feld, das der Angreifer **gerade verlassen hat**, zählt für die Verschiebung als frei: sind die anderen 4 orthogonalen Felder besetzt, der Angreifer kam aber von einem davon, landet der Gegner dort.
+  - Die Verschiebung folgt einer **festen Priorität**: rechts → links → oben → unten. Die gegnerische Figur belegt das erste freie orthogonale Feld in dieser Reihenfolge. Die Richtungen sind die des Spielfelds und für beide Mannschaften gleich: oben heißt in Richtung Reihe 12.
+  - Das Feld, das der Angreifer **gerade verlassen hat**, zählt für die Verschiebung als frei: sind die anderen 3 orthogonalen Felder besetzt, der Angreifer kam aber von einem davon, landet der Gegner dort.
+  - Felder im **eigenen Strafraum** der verschobenen Figur **zählen nie als frei**, auch nicht das gerade vom Angreifer verlassene: Dort darf nur ihr König stehen.
   - Bleibt nach dem oben Genannten **kein freies Feld** für die verschobene Figur, ist das Tackling **nicht erlaubt** (illegaler Zug).
 
 ### Dribbling

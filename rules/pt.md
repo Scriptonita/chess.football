@@ -122,8 +122,9 @@ A bola está sempre numa casa do tabuleiro. Pode estar **solta** ou **em posse**
 - **Captura no destino**: qualquer peça (incluindo o cavalo) que termine o seu movimento na casa da bola solta apanha-a.
 - **Entrada (desarme)**: ao moveres-te para a casa de uma peça adversária que tem a bola, roubas-lhe a posse e a peça adversária é deslocada para uma casa ortogonal adjacente livre.
   - **Não podes desarmar o rei adversário.**
-  - O deslocamento segue uma **prioridade fixa**: direita → esquerda → cima → baixo. A peça adversária ocupa a primeira casa ortogonal livre nessa ordem.
-  - A casa que o atacante **acaba de deixar** conta como livre para o deslocamento: se as outras 4 ortogonais estiverem ocupadas mas o atacante vier de uma delas, o adversário fica nessa.
+  - O deslocamento segue uma **prioridade fixa**: direita → esquerda → cima → baixo. A peça adversária ocupa a primeira casa ortogonal livre nessa ordem. As direções são as do tabuleiro, iguais para as duas equipas: cima é em direção à linha 12.
+  - A casa que o atacante **acaba de deixar** conta como livre para o deslocamento: se as outras 3 ortogonais estiverem ocupadas mas o atacante vier de uma delas, o adversário fica nessa.
+  - As casas da **própria área** da peça deslocada **nunca contam como livres**, nem sequer a que o atacante acaba de deixar: só o seu rei pode lá estar.
   - Se após aplicar o anterior **não restar nenhuma casa livre** para o deslocado, a entrada **não é permitida** (movimento ilegal).
 
 ### Condução
