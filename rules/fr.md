@@ -122,8 +122,9 @@ Le ballon est toujours sur une case du plateau. Il peut être **libre** ou **en 
 - **Capture à la destination** : toute pièce (y compris le cavalier) qui termine son mouvement sur la case du ballon libre le récupère.
 - **Tacle** : en te déplaçant sur la case d'une pièce adverse qui a le ballon, tu lui voles la possession et la pièce adverse est déplacée vers une case orthogonale adjacente libre.
   - **Tu ne peux pas tacler le roi adverse.**
-  - Le déplacement suit une **priorité fixe** : droite → gauche → haut → bas. La pièce adverse occupe la première case orthogonale libre dans cet ordre.
-  - La case que l'attaquant **vient de quitter** compte comme libre pour le déplacement : si les 4 autres orthogonales sont occupées mais que l'attaquant venait de l'une d'elles, l'adverse y atterrit.
+  - Le déplacement suit une **priorité fixe** : droite → gauche → haut → bas. La pièce adverse occupe la première case orthogonale libre dans cet ordre. Les directions sont celles du plateau, les mêmes pour les deux équipes : haut signifie vers la ligne 12.
+  - La case que l'attaquant **vient de quitter** compte comme libre pour le déplacement : si les 3 autres orthogonales sont occupées mais que l'attaquant venait de l'une d'elles, l'adverse y atterrit.
+  - Les cases de la **propre surface** de la pièce déplacée **ne comptent jamais comme libres**, pas même celle que l'attaquant vient de quitter : seul son roi peut s'y trouver.
   - Si après application de ce qui précède **il ne reste aucune case libre** pour la pièce déplacée, le tacle **n'est pas autorisé** (mouvement illégal).
 
 ### Conduite

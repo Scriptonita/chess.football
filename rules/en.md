@@ -122,8 +122,9 @@ The ball is always on a square. It can be **loose** or **in possession** of a pi
 - **Destination capture**: any piece (including the knight) that ends its move on the loose ball's square picks it up.
 - **Tackle**: when you move to the square of a rival piece holding the ball, you take the ball and the rival piece is displaced to an empty orthogonal adjacent square.
   - **You cannot tackle the rival king.**
-  - Displacement follows a **fixed priority**: right → left → up → down. The rival piece is placed on the first orthogonal empty square in that order.
-  - The square the attacker has **just vacated** counts as empty for the displacement: if the other four orthogonals are occupied but the attacker came from one of them, the rival lands there.
+  - Displacement follows a **fixed priority**: right → left → up → down. The rival piece is placed on the first orthogonal empty square in that order. Directions are those of the board, the same for both teams: up is towards row 12.
+  - The square the attacker has **just vacated** counts as empty for the displacement: if the other three orthogonals are occupied but the attacker came from one of them, the rival lands there.
+  - Squares in the displaced piece's **own area never count as empty**, not even the one the attacker has just vacated: only its king may stand there.
   - If after applying the above **no empty square remains** for the displaced piece, the tackle **is not allowed** (the move is illegal).
 
 ### Conducting
